@@ -1,0 +1,78 @@
+/* src/pages/ThirtyDays.css */
+
+.thirty-days {
+  padding: 20px;
+  text-align: center;
+}
+
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.day-card {
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.day-card:hover {
+  transform: translateY(-4px);
+}
+
+.day-card.completed {
+  background: #e6ffe6;
+  border: 2px solid #28a745;
+}
+
+.day-card h3 {
+  margin: 0 0 8px;
+  color: #333;
+}
+
+.day-card p {
+  margin: 4px 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+/* ── NEW: Completed day styling ── (add at the end) */
+
+.day-card {
+  /* your existing styles, e.g. */
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.day-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.day-card.completed {
+  background: #d4edda;           /* light green background */
+  border: 2px solid #28a745;     /* green border */
+  color: #155724;
+}
+
+.completed-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #28a745;
+  color: white;
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: bold;
+}

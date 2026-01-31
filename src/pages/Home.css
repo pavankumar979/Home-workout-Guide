@@ -1,0 +1,105 @@
+/* src/pages/Home.css */
+
+/* General home page styles */
+.home-page {
+  padding: 20px;
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+/* BMR section */
+.bmr-section {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 24px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.bmr-form label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: 500;
+}
+
+.bmr-form input,
+.bmr-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 4px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.bmr-form button {
+  margin-top: 16px;
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.bmr-result {
+  margin-top: 20px;
+  padding: 12px;
+  background: #e6f7ff;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.error {
+  color: #dc3545;
+  margin-top: 8px;
+  text-align: center;
+}
+/* Diet Food Section */
+.diet-food-section {
+  margin-top: 24px;
+}
+
+.diet-food-toggle {
+  width: 100%;
+  padding: 14px;
+  background: #28a745;           /* green button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.diet-food-content {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.diet-food-content h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.diet-food-content ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.diet-food-content li {
+  margin-bottom: 12px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.diet-food-content li:before {
+  content: "🍲";
+  position: absolute;
+  left: 0;
+}
